@@ -1,0 +1,52 @@
+{
+    "database": {
+        "host": "localhost",
+        "port": 3306,
+        "database": "knowledge_base",
+        "username": "root",
+        "password": "root",
+        "charset": "utf8mb4",
+        "pool_size": 10,
+        "max_overflow": 20,
+        "pool_timeout": 30,
+        "pool_recycle": 3600
+    },
+    "storage": {
+        "local_path": "./uploads",
+        "network_path": "",
+        "enable_network_storage": false,
+        "max_file_size": 52428800,
+        "allowed_extensions": ["pdf", "doc", "docx", "txt", "ppt", "pptx", "xls", "xlsx"],
+        "thumbnail_size": [200, 200]
+    },
+    "search": {
+        "results_per_page": 20,
+        "highlight_snippet_length": 200,
+        "enable_search_history": true,
+        "search_timeout": 30
+    },
+    "security": {
+        "password_min_length": 6,
+        "session_timeout": 3600,
+        "max_login_attempts": 5,
+        "lockout_duration": 300
+    },
+    "ui": {
+        "theme": "light",
+        "window_size": [1200, 800],
+        "font_family": "Microsoft YaHei",
+        "font_size": 10,
+        "primary_color": "#007ACC",
+        "secondary_color": "#F0F0F0",
+        "accent_color": "#4ECDC4",
+        "warning_color": "#FF6B6B",
+        "success_color": "#45B7D1"
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "./logs/app.log",
+        "max_size": 10485760,
+        "backup_count": 5,
+        "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+    }
+}
